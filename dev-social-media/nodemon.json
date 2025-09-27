@@ -1,0 +1,6 @@
+{
+  "watch": ["src"],
+  "ext": "js,json",
+  "ignore": ["node_modules/", ".git/", "dev-social-media-frontend/"],
+  "exec": "node"
+}
